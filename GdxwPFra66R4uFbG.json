@@ -15,6 +15,11 @@
 			"PlaceId": 456
 		},
 
+		"Camera": {
+			"Position": 268,
+			"Rotation": 232
+		}
+
 		"AnimationTrack": {
 			"KeyframeSequence": 392
 		},
