@@ -9,6 +9,12 @@
 			}
 		},
 
+		"DataModel": {
+			"CreatorId": 440,
+			"GameId": 448,
+			"PlaceId": 456
+		},
+
 		"AnimationTrack": {
 			"KeyframeSequence": 392
 		},
