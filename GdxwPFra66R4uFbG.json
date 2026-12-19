@@ -1,12 +1,56 @@
 {
 	"Roblox Version": "version-70bb79661b974de9",
 	"Offsets": {
-		"Alternative": {
-			"AttributeStorage": {
-				"Container": 8,
-				"Count": 16,
-				"SlotCount": 20
-			}
+		"Alternative": {},
+		
+		"ComponentMap": {
+			"SmallStart": 0,
+			"SmallEnd": 8,
+			"EntryStride": 16,
+			"EntryId": 8,
+			"EntryPointer": 0,
+			
+			"Deque": 24,
+			"DequeChunks": 0,
+			"DequeCount": 24,
+			
+			"Components": 56,
+			"ClassDescriptor": 24
+		},
+		
+		"Component": {
+			"AttributeContainer": 0
+		},
+		
+		"AttributeContainer": {
+			"Mode": 0,
+			"FlatEntries": 8,
+			"FlatCount": 16,
+			"EntryStride": 88,
+			
+			"BitsetStartWord": 16,
+			"BitsetWords": 24,
+			
+			"MapBuckets": 32,
+			"MapEntries": 40,
+			"MapCapacity": 12,
+			"MapCapacityLog2": 20
+		},
+		
+		"AttributeEntry": {
+			"Name": 0,
+			"Type": 8,
+			"ValueVTable": 16,
+			"ValueStorage": 24,
+			"Size": 88
+		},
+		
+		"Attribute": {
+			"Key": 0,
+			"Size": 88,
+			"TypeDesc": 8,
+			"TypeId": 48,
+			"Value": 24
 		},
 
 		"DataModel": {
@@ -25,28 +69,6 @@
 		},
 		"Instance": {
 			"ComponentMap": 56
-		},
-		"ComponentMap": {
-			"Begin": 0,
-			"End": 8
-		},
-		"Component": {
-			"Size": 16,
-			"Pointer": 0,
-			"Id": 8
-		},
-		"AttributeStorage": {
-			"Count": 8,
-			"SlotCount": 12,
-			"Container": 24
-		},
-		"Attribute": {
-			"Size": 88,
-			"NameContainer": 0,
-			"Name": 8,
-			"Type": 8,
-			"TypeId": 48,
-			"Value": 24
 		},
 		"DataModel": {
 		  "ConnectedToServer": 2016
