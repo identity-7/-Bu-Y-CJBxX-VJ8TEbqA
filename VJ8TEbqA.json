@@ -1,22 +1,22 @@
 {
-    "Roblox Version": "version-43c2aca1168645f1",
+    "Roblox Version": "version-c1f9d027352b4852",
     "Dumper Version": "2.2.5",
     "Offsets": {
         "TaskScheduler": {
-            "Pointer": 154786024,
+            "Pointer": 154786280,
             "JobStart": 200,
             "JobEnd": 208,
             "JobName": 24,
             "MaxFPS": 176
         },
         "VisualEngine": {
-            "Pointer": 149452664,
+            "Pointer": 149452920,
             "Dimensions": 0,
             "ViewMatrix": 432,
-            "FakeDataModel": 2800
+            "FakeDataModel": 0
         },
         "FakeDataModel": {
-            "Pointer": 155243088,
+            "Pointer": 155102512,
             "RealDataModel": 504
         },
         "MouseService": {
@@ -38,12 +38,12 @@
         },
         "Misc": {
             "StringLength": 16,
-            "Adornee": 216,
+            "Adornee": 0,
             "Value": 160,
             "AnimationId": 168
         },
         "HandleAdornment": {
-            "CFrame": 256
+            "CFrame": 0
         },
         "RenderJob": {
             "RenderView": 480,
@@ -51,9 +51,6 @@
             "RealDataModel": 496
         },
         "DataModel": {
-            "ToRenderView1": 480,
-            "ToRenderView2": 8,
-            "ToRenderView3": 40,
             "PlaceId": 424,
             "GameId": 416,
             "CreatorId": 408,
@@ -65,8 +62,8 @@
             "PrimitiveCount": 1120
         },
         "RunService": {
-            "HeartbeatTask": 140336,
-            "HeartbeatFPS": 218
+            "HeartbeatTask": 336,
+            "HeartbeatFPS": 226
         },
         "Workspace": {
             "World": 1072,
@@ -241,7 +238,7 @@
             "TurnSpeed": 536
         },
         "StatsItem": {
-            "Value": 8664
+            "Value": 4216
         },
         "Tool": {
             "Tooltip": 1120,
@@ -249,7 +246,7 @@
             "Grip": 1188,
             "Enabled": 1201,
             "CanBeDropped": 1200,
-            "ManualActivationOnly": 1202,
+            "ManualActivationOnly": 844,
             "RequiresHandle": 1203
         },
         "Clothing": {
@@ -288,7 +285,7 @@
             "Owner": 544,
             "Size": 452,
             "Rotation": 176,
-            "Flags": 5402,
+            "Flags": 6721,
             "Material": 598,
             "AssemblyLinearVelocity": 224,
             "AssemblyAngularVelocity": 236
@@ -490,10 +487,10 @@
         "LRUNode": {
             "Next": 0,
             "AssetID": 16,
-            "CachedItem": 64
+            "CachedItem": 56
         },
         "CachedItem": {
-            "FileMeshData": 64
+            "FileMeshData": 40
         },
         "FileMeshData": {
             "AABBMin": 384,
