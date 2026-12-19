@@ -13,17 +13,18 @@
             "Pointer": 149452920,
             "Dimensions": 2832,
             "ViewMatrix": 432,
-            "FakeDataModel": 2800
+            "FakeDataModel": 0
         },
         "FakeDataModel": {
-            "Pointer": 155243344,
+            "Pointer": 155102512,
             "RealDataModel": 504
         },
         "MouseService": {
             "SensitivityPointer": 0,
             "InputObject": 232,
             "InputObject2": 248,
-            "MousePosition": 188
+            "MousePosition": 188,
+            "MouseBehavior": 540
         },
         "Instance": {
             "This": 8,
@@ -47,9 +48,6 @@
             "RealDataModel": 496
         },
         "DataModel": {
-            "ToRenderView1": 480,
-            "ToRenderView2": 8,
-            "ToRenderView3": 40,
             "PlaceId": 424,
             "GameId": 416,
             "CreatorId": 408,
@@ -61,7 +59,7 @@
             "PrimitiveCount": 1120
         },
         "RunService": {
-            "HeartbeatTask": 5608,
+            "HeartbeatTask": 17456,
             "HeartbeatFPS": 226
         },
         "Workspace": {
@@ -149,7 +147,7 @@
             "Speed": 1316,
             "SpreadAngle": 1324,
             "Acceleration": 1256,
-            "Drag": 526,
+            "Drag": 1352,
             "TimeScale": 1412,
             "VelocityInheritance": 1416
         },
@@ -237,7 +235,7 @@
             "TurnSpeed": 536
         },
         "StatsItem": {
-            "Value": 6282
+            "Value": 1528
         },
         "Tool": {
             "Tooltip": 1120,
@@ -246,7 +244,7 @@
             "Enabled": 1201,
             "CanBeDropped": 1200,
             "ManualActivationOnly": 1202,
-            "RequiresHandle": 405
+            "RequiresHandle": 1203
         },
         "Clothing": {
             "Template": 232,
@@ -283,7 +281,7 @@
             "Owner": 544,
             "Size": 452,
             "Rotation": 176,
-            "Flags": 45260,
+            "Flags": 6569,
             "Material": 598,
             "AssemblyLinearVelocity": 224,
             "AssemblyAngularVelocity": 236
@@ -485,10 +483,10 @@
         "LRUNode": {
             "Next": 0,
             "AssetID": 16,
-            "CachedItem": 64
+            "CachedItem": 56
         },
         "CachedItem": {
-            "FileMeshData": 64
+            "FileMeshData": 40
         },
         "FileMeshData": {
             "AABBMin": 384,
