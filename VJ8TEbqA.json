@@ -1,6 +1,6 @@
 {
     "Roblox Version": "version-c1f9d027352b4852",
-    "Dumper Version": "2.2.5",
+    "Dumper Version": "2.2.7",
     "Offsets": {
         "TaskScheduler": {
             "Pointer": 154786280,
@@ -11,12 +11,12 @@
         },
         "VisualEngine": {
             "Pointer": 149452920,
-            "Dimensions": 0,
+            "Dimensions": 2832,
             "ViewMatrix": 432,
-            "FakeDataModel": 0
+            "FakeDataModel": 2800
         },
         "FakeDataModel": {
-            "Pointer": 155102512,
+            "Pointer": 155243344,
             "RealDataModel": 504
         },
         "MouseService": {
@@ -38,12 +38,8 @@
         },
         "Misc": {
             "StringLength": 16,
-            "Adornee": 0,
             "Value": 160,
             "AnimationId": 168
-        },
-        "HandleAdornment": {
-            "CFrame": 0
         },
         "RenderJob": {
             "RenderView": 480,
@@ -51,6 +47,9 @@
             "RealDataModel": 496
         },
         "DataModel": {
+            "ToRenderView1": 480,
+            "ToRenderView2": 8,
+            "ToRenderView3": 40,
             "PlaceId": 424,
             "GameId": 416,
             "CreatorId": 408,
@@ -62,7 +61,7 @@
             "PrimitiveCount": 1120
         },
         "RunService": {
-            "HeartbeatTask": 336,
+            "HeartbeatTask": 5608,
             "HeartbeatFPS": 226
         },
         "Workspace": {
@@ -150,7 +149,7 @@
             "Speed": 1316,
             "SpreadAngle": 1324,
             "Acceleration": 1256,
-            "Drag": 1352,
+            "Drag": 526,
             "TimeScale": 1412,
             "VelocityInheritance": 1416
         },
@@ -238,7 +237,7 @@
             "TurnSpeed": 536
         },
         "StatsItem": {
-            "Value": 4216
+            "Value": 6282
         },
         "Tool": {
             "Tooltip": 1120,
@@ -246,8 +245,8 @@
             "Grip": 1188,
             "Enabled": 1201,
             "CanBeDropped": 1200,
-            "ManualActivationOnly": 844,
-            "RequiresHandle": 1203
+            "ManualActivationOnly": 1202,
+            "RequiresHandle": 405
         },
         "Clothing": {
             "Template": 232,
@@ -260,14 +259,13 @@
             "BodyPart": 304
         },
         "Camera": {
-            "Position": 0,
             "Rotation": 192,
             "CameraSubject": 176,
             "FieldOfView": 296,
             "ImagePlaneDepth": 724,
             "CameraType": 288,
-            "Viewport": 0,
-            "ViewportSize": 0
+            "Viewport": 644,
+            "ViewportSize": 708
         },
         "BasePart": {
             "Primitive": 376,
@@ -285,7 +283,7 @@
             "Owner": 544,
             "Size": 452,
             "Rotation": 176,
-            "Flags": 6721,
+            "Flags": 45260,
             "Material": 598,
             "AssemblyLinearVelocity": 224,
             "AssemblyAngularVelocity": 236
@@ -345,7 +343,7 @@
         },
         "GuiBase2D": {
             "AbsoluteSize": 0,
-            "AbsolutePosition": 0,
+            "AbsolutePosition": 248,
             "AbsoluteRotation": 208
         },
         "UserInputService": {
@@ -487,10 +485,10 @@
         "LRUNode": {
             "Next": 0,
             "AssetID": 16,
-            "CachedItem": 56
+            "CachedItem": 64
         },
         "CachedItem": {
-            "FileMeshData": 40
+            "FileMeshData": 64
         },
         "FileMeshData": {
             "AABBMin": 384,
